@@ -1,0 +1,5 @@
+{
+  "name": "AI Worksheet Creator",
+  "description": "An application that allows teachers to paste text content and automatically transform it into a professionally designed worksheet, with styles for different age groups (Kids, Teens, Adults).",
+  "requestFramePermissions": []
+}
